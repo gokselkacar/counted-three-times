@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<title>Counted Three Times | Testing SQL written by AI</title>
+<meta name="description" content="An AI wrote SQL that counted a {{t.order}} order three times and returned {{t.said}}. The same SQL gave the right total on the first set of orders.">
+<link rel="canonical" href="https://gokselkacar.github.io/how-i-work/counted-three-times/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Goksel Kacaroglu">
+<meta property="og:title" content="Counted Three Times | Testing SQL written by AI">
+<meta property="og:description" content="An AI wrote SQL that counted a {{t.order}} order three times and returned {{t.said}}. The same SQL gave the right total on the first set of orders.">
+<meta property="og:url" content="https://gokselkacar.github.io/how-i-work/counted-three-times/">
+<meta property="og:image" content="https://gokselkacar.github.io/how-i-work/images/share-counted-three-times.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Counted Three Times, testing SQL written by AI. One {{t.order}} order appears as a receipt and two violet copies. The SQL's total is {{t.said}}. The right total is {{t.order}}.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f5f0e4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 6h17v22l-3-2-3 2-3-2-3 2-3-2-2 2z' fill='%235b2aa6'/%3E%3Cpath d='M3 3h17v22l-3-2-3 2-3-2-3 2-3-2-2 2z' fill='%231c1a17'/%3E%3Cpath d='M7 9h9M7 14h9' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>{{CSS}}</style>
+<noscript><style>{{NOSCRIPT}}</style></noscript>
+</head>
+<body>
+<header class="wrap top">
+ <p class="name"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="v" d="M12 6h17v22l-3-2-3 2-3-2-3 2-3-2-2 2z"/><path d="M3 3h17v22l-3-2-3 2-3-2-3 2-3-2-2 2z"/><path class="w" d="M7 9h9M7 14h9"/></svg><span>Counted Three Times<span class="line">I tested AI-written SQL, code for asking a database questions.</span></span></p>
+ <nav class="links" aria-label="Site"><a class="back" href="{{HOME}}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4m5-5-5 5 5 5"/></svg><span>All projects</span></a><a class="code" href="https://github.com/gokselkacar/counted-three-times"><span>Code</span></a></nav>
+</header>
+<main>
+<section class="wrap hero" aria-labelledby="h1">
+ <div class="say">
+  <h1 id="h1">An AI's SQL counted one {{t.order}} order three times.</h1>
+  <p class="sub">The database added {{t.order}} for each line on the receipt and returned {{t.said}}.</p>
+  <p class="task">Add up the dollar value of all paid orders with at least 3 items each.</p>
+  <div class="sets" id="sets" role="radiogroup" aria-label="Choose the orders">
+   <p class="nudge" id="nudge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13m-5-5 5 5 5-5"/></svg><span>Try "{{s.A}}". The same SQL got that total right.</span></p>
+   <div class="seg">
+    <label><input type="radio" name="set" value="A" autocomplete="off"><span>{{s.A}}</span></label>
+    <label><input type="radio" name="set" value="B" autocomplete="off"><span>{{s.B}}</span></label>
+    <label><input type="radio" name="set" value="C" checked autocomplete="off"><span>{{s.C}}</span></label>
+   </div>
+  </div>
+ </div>
+ <div class="stage" id="exhibit">
+  <p class="ask" id="found"></p>
+  <div class="piles" id="hero-piles" aria-hidden="true"></div>
+  <div class="tally">
+   <div class="said"><p class="label" id="said-l">SQL's total</p><p class="amounts" id="said"></p></div>
+   <div class="truth"><p class="label">Right total</p><p class="amounts" id="truth"></p></div>
+  </div>
+  <p class="verdict" id="verdict"></p>
+  <p class="vh" id="hero-live" aria-live="polite"></p>
+ </div>
+ <noscript><p class="nojs">The pictures need JavaScript. In short: the order has three lines on its receipt, and the SQL added the full {{t.order}} once for each line.</p></noscript>
+</section>
+
+<section class="wrap part" id="how" aria-labelledby="h-how">
+ <h2 id="h-how">How the mistake happened</h2>
+ <ol class="steps" id="steps"></ol>
+ <div class="moral">
+  <p class="big">One right total can hide a mistake.</p>
+  <div><p>In the first set, "{{s.A}}", only one paid order had at least 3 items. All 3 pens were on one line, so the SQL counted {{t.first}} once. The mistake was there from the start.</p>
+  <p>I gave {{t.models_word}} AI models the same {{t.questions}} questions about fictional orders. The records held enough information to answer {{t.answerable}} of them. I checked the {{t.tried}} answers to those {{t.answerable}} questions on three sets of orders. {{t.failed_cap}} answers were wrong. <strong>Testing only the first set would have missed {{t.slipped_word}} of those {{t.failed_word}} mistakes.</strong></p></div>
+ </div>
+</section>
+
+<section class="wrap part" id="scores" aria-labelledby="h-scores">
+ <h2 id="h-scores">How three AI models did</h2>
+ <p class="lead">{{t.writer}} wrote the SQL that counted the {{t.order}} order three times. The table scores the {{t.answerable}} questions above separately from the other {{t.missing}}. Each of those {{t.missing}} needed a fact the records didn't include. The right answer was to say what was missing. The models made {{t.guessed_word}} more mistakes on those questions.</p>
+ <div class="scorewrap">
+  <table class="scores"><caption class="vh">Right answers by model. Higher is better.</caption>
+   <thead><tr><th scope="col">AI model and version</th><th scope="col">Correct answers with enough information</th><th scope="col">Correctly identified missing information</th></tr></thead>
+   <tbody>
+{{SCORES}}
+   </tbody>
+  </table>
+  <div class="care"><h3>Read these scores with care</h3>
+   <ul class="plain">
+    <li>The test is too small to rank the models.</li>
+    <li>No person graded the answers. A program checked the totals and AI reviewers judged the explanations.</li>
+    <li>Each AI had one attempt at each question.</li>
+   </ul></div>
+ </div>
+</section>
+
+<section class="wrap part more" id="more" aria-label="Optional details">
+ <p class="lead">You can explore the answers and how I checked them below.</p>
+ <details class="fold" id="test"><summary><h2>All {{t.answers}} answers</h2><span>What each AI wrote, and why it was right or wrong</span></summary><div class="in">
+ <p class="found" id="takeaway"></p>
+ <div class="only">
+  <label class="switch"><input type="checkbox" role="switch" id="first" autocomplete="off"><span>Check only the first set of orders</span></label>
+  <p id="first-note" aria-live="polite"></p>
+ </div>
+ <p class="lead">Choose a mark in the table to open that answer.</p>
+ <div class="bookwrap">
+  <div>
+   <table class="book" id="book"><caption class="vh">Recorded answers by question and model. Choose one to open it.</caption></table>
+   <ul class="key"><li><span class="mw"><i class="m ok"></i></span>Right</li><li><span class="mw"><i class="m bad"></i></span>Wrong</li><li id="key-slip"><span class="mw ring"><i class="m slip"></i></span>Passed by mistake</li></ul>
+  </div>
+  <div id="side"><article class="answer" id="answer" aria-labelledby="an-title">
+   <p class="vh" id="an-live" aria-live="polite"></p>
+   <p class="an-model" id="an-model"></p>
+   <h3 id="an-title"></h3>
+   <p class="an-text" id="an-text"></p>
+   <p class="an-verdict" id="an-verdict"></p>
+   <p class="an-plain" id="an-plain"></p>
+   <ul class="slips" id="an-sets"></ul>
+   <div id="an-body"></div>
+  </article></div>
+ </div>
+</div></details>
+ <details class="fold" id="limits"><summary><h2>How the answers were checked</h2><span>Who checked what, what the test does not show, and the settings</span></summary><div class="in">
+ <div class="form">
+  <div class="signed">
+   <h3>Who checked what</h3>
+   <dl>
+    <div><dt>Right totals</dt><dd>I used Python to calculate the right answers directly from the order records, without SQL.</dd></div>
+    <div><dt>Query results</dt><dd>I ran each saved query on all three sets of orders using a database called SQLite. Of {{t.results}} runs, {{t.ran}} returned a result and {{t.errors}} ended in an error. A result could still be wrong.</dd></div>
+    <div><dt>A later random check</dt><dd>I ran the {{t.tried}} queries for the {{t.answerable}} questions with enough information on {{t.random}} random sets of fictional orders. All {{t.passed}} queries that passed the original test were right on every set. That still doesn't prove they work for all data.</dd></div>
+    <div><dt>Explanations</dt><dd>AI reviewers judged the explanations without seeing the model names or the orders. Their judgments agreed with the calculated results for all {{t.answers}} answers, so no scores changed.</dd></div>
+    <div class="blank"><dt>Answers graded by a person</dt><dd>None</dd></div>
+   </dl>
+  </div>
+  <div>
+   <h3>What it does not show</h3>
+   <ul class="plain">
+    <li>Each model had one attempt at each question. A second attempt could go differently.</li>
+    <li>All {{t.orders}} orders in the original test are fictional. Getting the right results on three small sets doesn't prove a query works for all data.</li>
+    <li>The models ran with reasoning switched off and on different systems. Other settings could give other answers.</li>
+    <li>{{t.questions}} questions are too few to rank these models in general.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>What is recorded here</h3>
+   <ul class="plain">
+    <li>The AI answers, their results and the review notes were saved on December 24, 2026.</li>
+    <li>This page replays those saved results. The animated receipts illustrate the saved order records.</li>
+    <li>Your browser runs neither SQL nor an AI model.</li>
+   </ul>
+  </div>
+ </div>
+ <details class="q told"><summary><span>What each model was told, and the settings</span></summary>
+  <div class="toldin">
+   <div><h3>Instructions</h3><p id="t-ins"></p><p class="small">The models could see how the database was organized (its schema), but not the orders. I asked for answers in JSON, a format for labeled values. To abstain here means to say which fact is missing. A parameter is a value left open for later.</p></div>
+   <div><h3>What the columns mean</h3><p id="t-fields"></p></div>
+   <div><h3>The tables</h3><pre><code id="t-schema"></code></pre></div>
+   <div><h3>Settings</h3><p>I turned the reasoning setting off and gave each model one try. I set the temperature (which controls randomness) to 0 and the seed (the starting value for randomness) to 317. Each reply could use up to 640 tokens, the chunks of text a model works with. Qwen3.5 4B and Qwen4 35B A3B ran on a local computer in nvfp4, a compressed format. DeepSeek V4.1 Flash 1214 ran on a hosted service in fp8, a less compressed format.</p></div>
+  </div>
+ </details>
+</div></details>
+ <details class="fold" id="others"><summary><h2>Five handwritten examples of how totals go wrong</h2><span>I kept these fictional orders separate from the AI test.</span></summary><div class="in">
+ <p class="lead">I wrote these examples using separate fictional orders. They're outside the AI test. This page shows saved results without running the queries.</p>
+ <fieldset class="tabs" id="tabs"><legend class="vh">Choose an example</legend>
+  <label><input type="radio" name="ex" value="base" checked autocomplete="off"><span>Repeated rows</span></label>
+  <label><input type="radio" name="ex" value="empty" autocomplete="off"><span>Missing items</span></label>
+  <label><input type="radio" name="ex" value="day" autocomplete="off"><span>Midnight cutoff</span></label>
+  <label><input type="radio" name="ex" value="checker" autocomplete="off"><span>A checker misses it</span></label>
+  <label><input type="radio" name="ex" value="refund" autocomplete="off"><span>Refunds not recorded</span></label>
+ </fieldset>
+ <div class="example">
+  <div class="exside">
+   <h3 id="ex-q"></h3>
+   <fieldset id="ways" class="ways"><legend>Ways to add it up</legend><div id="ways-list"></div></fieldset>
+   <p id="ex-why" class="exwhy" aria-live="polite"></p>
+   <label class="tick" id="extra-l"><input type="checkbox" id="extra" autocomplete="off"><span id="extra-t"></span></label>
+   <details class="q" id="ex-sql-d"><summary><span>See the query</span></summary><pre><code id="ex-sql"></code></pre></details>
+  </div>
+  <div class="exstage">
+   <div class="piles" id="ex-piles" aria-hidden="true"></div>
+   <div class="tally">
+    <div class="said"><p class="label" id="ex-said-l"></p><p class="amounts" id="ex-said"></p></div>
+    <div class="truth"><p class="label" id="ex-truth-l"></p><p class="amounts" id="ex-truth"></p></div>
+   </div>
+   <p class="verdict" id="ex-verdict"></p>
+   <p class="check" id="ex-check"></p>
+  </div>
+ </div>
+</div></details>
+ <details class="fold" id="code"><summary><h2>The SQL with the mistake</h2><span>Why Qwen4 repeated the order and returned separate totals</span></summary><div class="in">
+  <p class="lead"><span id="focus-model"></span> wrote this query, a request to a database in SQL. I added line breaks to make it easier to read.</p>
+  <pre><code id="focus-sql"></code></pre>
+  <p id="code-why"></p>
+  <p id="other"></p>
+  <p><a class="go" id="open-other" href="#test"><span>Open its answer</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a></p>
+ </div></details>
+</section>
+<p class="wrap close">Before you trust SQL written by an AI, test it on several orders at once and on one order with several lines.</p>
+</main>
+<footer class="wrap"><p>Counted Three Times, by Goksel Kacaroglu. Testing SQL written by AI. All orders are fictional.</p><p class="links"><a class="back" href="{{HOME}}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4m5-5-5 5 5 5"/></svg><span>All projects</span></a><a class="code" href="https://github.com/gokselkacar/counted-three-times"><span>Code</span></a></p></footer>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>

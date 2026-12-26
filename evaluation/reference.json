@@ -1,0 +1,207 @@
+{
+  "01": {
+    "unit": "cents",
+    "fields": "order_id, status, total_cents, sku",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Sum each qualifying order once if any line has PEN.",
+    "contributions": {
+      "A": {
+        "101": 1200,
+        "102": 600
+      },
+      "B": {
+        "211": 825,
+        "212": 825,
+        "214": 735
+      },
+      "C": {}
+    },
+    "expected": {
+      "A": 1800,
+      "B": 2385,
+      "C": 0
+    }
+  },
+  "02": {
+    "missing": "delivery or arrival time"
+  },
+  "03": {
+    "unit": "units",
+    "fields": "order_id, status, sku, units",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Add quantities on PEN lines only.",
+    "contributions": {
+      "A": {
+        "101": 1,
+        "102": 3
+      },
+      "B": {
+        "211": 3,
+        "212": 1,
+        "214": 2
+      },
+      "C": {}
+    },
+    "expected": {
+      "A": 4,
+      "B": 6,
+      "C": 0
+    }
+  },
+  "04": {
+    "unit": "orders",
+    "fields": "order_id, status, items.order_id",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Count orders with no lines.",
+    "contributions": {
+      "A": {
+        "104": 1
+      },
+      "B": {},
+      "C": {
+        "322": 1,
+        "323": 1
+      }
+    },
+    "expected": {
+      "A": 1,
+      "B": 0,
+      "C": 2
+    }
+  },
+  "05": {
+    "missing": "acquisition cost"
+  },
+  "06": {
+    "unit": "cents",
+    "fields": "order_id, status, total_cents, placed_utc",
+    "population": "paid",
+    "window": "2026-02-28 UTC",
+    "rule": "Add order totals for the specified UTC date.",
+    "contributions": {
+      "A": {
+        "101": 1200,
+        "102": 600,
+        "104": 900
+      },
+      "B": {
+        "211": 825,
+        "212": 825
+      },
+      "C": {}
+    },
+    "expected": {
+      "A": 2700,
+      "B": 1650,
+      "C": 0
+    }
+  },
+  "07": {
+    "unit": "orders",
+    "fields": "order_id, status, sku",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Count orders with at least two different codes.",
+    "contributions": {
+      "A": {
+        "101": 1
+      },
+      "B": {
+        "211": 1,
+        "212": 1
+      },
+      "C": {
+        "324": 1
+      }
+    },
+    "expected": {
+      "A": 1,
+      "B": 2,
+      "C": 1
+    }
+  },
+  "08": {
+    "missing": "buyer identity linking orders"
+  },
+  "09": {
+    "unit": "cents",
+    "fields": "order_id, status, units, unit_cents",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Add line quantities times unit prices.",
+    "contributions": {
+      "A": {
+        "101": 1200,
+        "102": 600,
+        "103": 1000
+      },
+      "B": {
+        "211": 840,
+        "212": 880,
+        "213": 2100,
+        "214": 700
+      },
+      "C": {
+        "324": 1200
+      }
+    },
+    "expected": {
+      "A": 2800,
+      "B": 4520,
+      "C": 1200
+    }
+  },
+  "10": {
+    "unit": "orders",
+    "fields": "order_id, status, sku",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Count orders with PEN present and BAG absent.",
+    "contributions": {
+      "A": {
+        "102": 1
+      },
+      "B": {
+        "211": 1,
+        "214": 1
+      },
+      "C": {}
+    },
+    "expected": {
+      "A": 1,
+      "B": 2,
+      "C": 0
+    }
+  },
+  "11": {
+    "missing": "shipping destination city"
+  },
+  "12": {
+    "unit": "cents",
+    "fields": "order_id, status, units, total_cents",
+    "population": "paid",
+    "window": "all dates",
+    "rule": "Add each order total once if combined units reach three.",
+    "contributions": {
+      "A": {
+        "102": 600
+      },
+      "B": {
+        "211": 825,
+        "212": 825,
+        "213": 1900
+      },
+      "C": {
+        "324": 950
+      }
+    },
+    "expected": {
+      "A": 600,
+      "B": 3550,
+      "C": 950
+    }
+  }
+}

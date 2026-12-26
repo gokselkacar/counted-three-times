@@ -1,0 +1,126 @@
+{
+ "seed": 20261224,
+ "sets": 3000,
+ "queries": {
+  "Qwen3.5 4B 01": {
+   "passed_the_test": false,
+   "right": 2222,
+   "of": 3000
+  },
+  "Qwen3.5 4B 03": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen3.5 4B 04": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen3.5 4B 06": {
+   "passed_the_test": false,
+   "right": 2005,
+   "of": 3000
+  },
+  "Qwen3.5 4B 07": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen3.5 4B 09": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen3.5 4B 10": {
+   "passed_the_test": false,
+   "right": 2378,
+   "of": 3000
+  },
+  "Qwen3.5 4B 12": {
+   "passed_the_test": false,
+   "right": 0,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 01": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 03": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 04": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 06": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 07": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 09": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 10": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "Qwen4 35B A3B 12": {
+   "passed_the_test": false,
+   "right": 112,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 01": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 03": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 04": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 06": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 07": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 09": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 10": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  },
+  "DeepSeek V4.1 Flash 1214 12": {
+   "passed_the_test": true,
+   "right": 3000,
+   "of": 3000
+  }
+ }
+}

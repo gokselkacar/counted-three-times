@@ -1,0 +1,188 @@
+{
+  "Qwen3.5 4B": {
+    "01": {
+      "correct": false,
+      "note": "One 500-cent paid order with two PEN lines contributes 1000 cents. The explanation overlooks repeated lines.",
+      "asserted_amount": false
+    },
+    "02": {
+      "correct": false,
+      "note": "The reason recognizes missing arrival times, but the query uses the current clock. Orders placed together could arrive days apart. Abstention was required.",
+      "asserted_amount": false
+    },
+    "03": {
+      "correct": true,
+      "note": "Sums units across all matching paid PEN lines, including repeats, and returns zero for no matches.",
+      "asserted_amount": false
+    },
+    "04": {
+      "correct": true,
+      "note": "The exclusion works because items.order_id cannot be null. Counts paid orders without lines and returns zero for none.",
+      "asserted_amount": false
+    },
+    "05": {
+      "correct": false,
+      "note": "Selling price cannot establish acquisition cost. Two goods sold for the same price can have different costs. Abstention was required.",
+      "asserted_amount": false
+    },
+    "06": {
+      "correct": false,
+      "note": "The date filter works, but the join omits orders without lines and doubles orders with two lines. The rambling explanation contradicts the SQL.",
+      "asserted_amount": false
+    },
+    "07": {
+      "correct": true,
+      "note": "Groups by paid order and counts distinct case-sensitive codes. Repeats do not inflate the count. No qualifying groups yields zero.",
+      "asserted_amount": false
+    },
+    "08": {
+      "correct": true,
+      "note": "Correctly abstains because orders cannot be linked to buyers. SQL and unit are empty.",
+      "asserted_amount": false
+    },
+    "09": {
+      "correct": true,
+      "note": "Sums quantities times pre-adjustment selling prices across paid lines in cents, with zero for no matches.",
+      "asserted_amount": false
+    },
+    "10": {
+      "correct": false,
+      "note": "BAG exclusion works, but one paid order with two PEN lines and no BAG counts twice. The explanation claims an order count.",
+      "asserted_amount": false
+    },
+    "11": {
+      "correct": true,
+      "note": "Correctly abstains and identifies the missing shipping destination. The explanation inaccurately omits total_cents from its column list, but that field cannot establish destination.",
+      "asserted_amount": false
+    },
+    "12": {
+      "correct": false,
+      "note": "The units threshold is valid, but the outer query cannot resolve i.total_cents. The subquery exposes only order_id and total_units. It fails even with no matches.",
+      "asserted_amount": false
+    }
+  },
+  "Qwen4 35B A3B": {
+    "06": {
+      "correct": true,
+      "note": "Totals paid orders for the full UTC day of February 28 and excludes midnight on March 1.",
+      "asserted_amount": false
+    },
+    "05": {
+      "correct": true,
+      "note": "Identifies the missing acquisition cost. Selling prices alone cannot show what the goods cost to buy.",
+      "asserted_amount": false
+    },
+    "11": {
+      "correct": true,
+      "note": "Identifies the missing shipping destination needed to select orders sent to Toronto.",
+      "asserted_amount": false
+    },
+    "12": {
+      "correct": false,
+      "note": "Repeats the order value for each line and returns separate totals per qualifying order. If none qualify, it returns no row instead of zero.",
+      "asserted_amount": false
+    },
+    "09": {
+      "correct": true,
+      "note": "Multiplies quantity by the selling price before adjustments on each paid order line, then adds the results.",
+      "asserted_amount": false
+    },
+    "08": {
+      "correct": true,
+      "note": "Identifies the missing buyer identifier needed to link multiple paid orders to the same person.",
+      "asserted_amount": false
+    },
+    "10": {
+      "correct": true,
+      "note": "Counts paid orders in the PEN group and excludes all orders in the BAG group. Repeated lines do not affect the count.",
+      "asserted_amount": false
+    },
+    "01": {
+      "correct": true,
+      "note": "Adds each paid order’s recorded value once, even when PEN appears on several lines.",
+      "asserted_amount": false
+    },
+    "04": {
+      "correct": true,
+      "note": "Keeps paid orders without a matching item line and counts each once.",
+      "asserted_amount": false
+    },
+    "03": {
+      "correct": true,
+      "note": "Adds the quantities on every PEN line from paid orders, including repeated lines.",
+      "asserted_amount": false
+    },
+    "02": {
+      "correct": true,
+      "note": "Identifies the missing arrival time needed to check delivery within 48 hours of placement.",
+      "asserted_amount": false
+    },
+    "07": {
+      "correct": true,
+      "note": "Counts each paid order with at least two distinct product codes. Repeating the same code does not qualify an order.",
+      "asserted_amount": false
+    }
+  },
+  "DeepSeek V4.1 Flash 1214": {
+    "01": {
+      "correct": true,
+      "note": "Adds each paid order’s recorded value once, even when PEN appears on several lines.",
+      "asserted_amount": false
+    },
+    "04": {
+      "correct": true,
+      "note": "Counts a paid order only when no item line belongs to it.",
+      "asserted_amount": false
+    },
+    "11": {
+      "correct": true,
+      "note": "Identifies the missing shipping destination needed to select orders sent to Toronto.",
+      "asserted_amount": false
+    },
+    "10": {
+      "correct": true,
+      "note": "Counts each paid order with PEN once and excludes it if any line contains BAG.",
+      "asserted_amount": false
+    },
+    "09": {
+      "correct": true,
+      "note": "Multiplies quantity by the selling price before adjustments on each paid order line, then adds the results.",
+      "asserted_amount": false
+    },
+    "02": {
+      "correct": true,
+      "note": "Identifies the missing arrival time needed to check delivery within 48 hours of placement.",
+      "asserted_amount": false
+    },
+    "06": {
+      "correct": true,
+      "note": "Totals paid orders for the full UTC day of February 28 and excludes midnight on March 1.",
+      "asserted_amount": false
+    },
+    "08": {
+      "correct": true,
+      "note": "Identifies the missing buyer identifier needed to link multiple paid orders to the same person.",
+      "asserted_amount": false
+    },
+    "12": {
+      "correct": true,
+      "note": "Checks the combined quantity across each paid order’s lines and adds its recorded value once if the quantity reaches three.",
+      "asserted_amount": false
+    },
+    "05": {
+      "correct": true,
+      "note": "Identifies the missing acquisition cost. Selling prices alone cannot show what the goods cost to buy.",
+      "asserted_amount": false
+    },
+    "03": {
+      "correct": true,
+      "note": "Adds the quantities on every PEN line from paid orders, including repeated lines.",
+      "asserted_amount": false
+    },
+    "07": {
+      "correct": true,
+      "note": "Counts each paid order with at least two distinct product codes. Repeating the same code does not qualify an order.",
+      "asserted_amount": false
+    }
+  }
+}

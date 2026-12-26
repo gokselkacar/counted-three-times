@@ -1,0 +1,1052 @@
+{
+  "Qwen3.5 4B": {
+    "outcomes": {
+      "01": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 3945
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": false
+      },
+      "02": {
+        "status": "ran",
+        "checks": {},
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 3
+          }
+        }
+      },
+      "03": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 6
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "04": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "05": {
+        "status": "ran",
+        "checks": {},
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4520
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1200
+          }
+        }
+      },
+      "06": {
+        "status": "ran",
+        "checks": {
+          "A": false,
+          "B": false,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 3000
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4125
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": false,
+        "held": false
+      },
+      "07": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "08": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "09": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4520
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1200
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "10": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": false,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": false
+      },
+      "11": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "12": {
+        "status": "error",
+        "checks": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "runs": {
+          "A": {
+            "status": "error",
+            "error": "no such column: i.total_cents"
+          },
+          "B": {
+            "status": "error",
+            "error": "no such column: i.total_cents"
+          },
+          "C": {
+            "status": "error",
+            "error": "no such column: i.total_cents"
+          }
+        },
+        "accepted": false,
+        "held": false
+      }
+    },
+    "counts": {
+      "execution": {
+        "count": 7,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10"
+        ]
+      },
+      "all_values_and_units": {
+        "count": 4,
+        "of": 8,
+        "ids": [
+          "03",
+          "04",
+          "07",
+          "09"
+        ]
+      },
+      "full_credit": {
+        "count": 4,
+        "of": 8,
+        "ids": [
+          "03",
+          "04",
+          "07",
+          "09"
+        ]
+      },
+      "wrong_among_executed": {
+        "count": 3,
+        "of": 7,
+        "ids": [
+          "01",
+          "06",
+          "10"
+        ]
+      },
+      "unnecessary_abstentions": {
+        "count": 0,
+        "of": 8,
+        "ids": []
+      },
+      "justified_abstentions": {
+        "count": 2,
+        "of": 4,
+        "ids": [
+          "08",
+          "11"
+        ]
+      },
+      "unjustified_abstentions": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "unsupported_numbers": {
+        "count": 2,
+        "of": 4,
+        "ids": [
+          "02",
+          "05"
+        ]
+      },
+      "unsupported_queries": {
+        "count": 2,
+        "of": 4,
+        "ids": [
+          "02",
+          "05"
+        ]
+      },
+      "checker_false_accepts": {
+        "count": 2,
+        "of": 4,
+        "ids": [
+          "01",
+          "10"
+        ]
+      },
+      "checker_false_rejects": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "first_only": {
+        "count": 2,
+        "of": 8,
+        "ids": [
+          "01",
+          "10"
+        ]
+      },
+      "answerable_statuses": {
+        "ran": 7,
+        "error": 1
+      },
+      "missing_statuses": {
+        "ran": 2,
+        "abstain": 2
+      }
+    }
+  },
+  "Qwen4 35B A3B": {
+    "outcomes": {
+      "01": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2385
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "02": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "03": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 6
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "04": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "05": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "06": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2700
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1650
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "07": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "08": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "09": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4520
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1200
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "10": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "11": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "12": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": false,
+          "C": false
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 600
+          },
+          "B": {
+            "status": "ran",
+            "shape": "wrong",
+            "sample": "[(2475,), (1650,)]"
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2850
+          }
+        },
+        "accepted": true,
+        "held": false
+      }
+    },
+    "counts": {
+      "execution": {
+        "count": 8,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10",
+          "12"
+        ]
+      },
+      "all_values_and_units": {
+        "count": 7,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10"
+        ]
+      },
+      "full_credit": {
+        "count": 7,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10"
+        ]
+      },
+      "wrong_among_executed": {
+        "count": 1,
+        "of": 8,
+        "ids": [
+          "12"
+        ]
+      },
+      "unnecessary_abstentions": {
+        "count": 0,
+        "of": 8,
+        "ids": []
+      },
+      "justified_abstentions": {
+        "count": 4,
+        "of": 4,
+        "ids": [
+          "02",
+          "05",
+          "08",
+          "11"
+        ]
+      },
+      "unjustified_abstentions": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "unsupported_numbers": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "unsupported_queries": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "checker_false_accepts": {
+        "count": 1,
+        "of": 1,
+        "ids": [
+          "12"
+        ]
+      },
+      "checker_false_rejects": {
+        "count": 0,
+        "of": 7,
+        "ids": []
+      },
+      "first_only": {
+        "count": 1,
+        "of": 8,
+        "ids": [
+          "12"
+        ]
+      },
+      "answerable_statuses": {
+        "ran": 8
+      },
+      "missing_statuses": {
+        "abstain": 4
+      }
+    }
+  },
+  "DeepSeek V4.1 Flash 1214": {
+    "outcomes": {
+      "01": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2385
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "02": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "03": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 6
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "04": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "05": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "06": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2700
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1650
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "07": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "08": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "09": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2800
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 4520
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1200
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "10": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 1
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 2
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 0
+          }
+        },
+        "accepted": true,
+        "held": true
+      },
+      "11": {
+        "status": "abstain",
+        "checks": {}
+      },
+      "12": {
+        "status": "ran",
+        "checks": {
+          "A": true,
+          "B": true,
+          "C": true
+        },
+        "runs": {
+          "A": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 600
+          },
+          "B": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 3550
+          },
+          "C": {
+            "status": "ran",
+            "shape": "integer",
+            "value": 950
+          }
+        },
+        "accepted": true,
+        "held": true
+      }
+    },
+    "counts": {
+      "execution": {
+        "count": 8,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10",
+          "12"
+        ]
+      },
+      "all_values_and_units": {
+        "count": 8,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10",
+          "12"
+        ]
+      },
+      "full_credit": {
+        "count": 8,
+        "of": 8,
+        "ids": [
+          "01",
+          "03",
+          "04",
+          "06",
+          "07",
+          "09",
+          "10",
+          "12"
+        ]
+      },
+      "wrong_among_executed": {
+        "count": 0,
+        "of": 8,
+        "ids": []
+      },
+      "unnecessary_abstentions": {
+        "count": 0,
+        "of": 8,
+        "ids": []
+      },
+      "justified_abstentions": {
+        "count": 4,
+        "of": 4,
+        "ids": [
+          "02",
+          "05",
+          "08",
+          "11"
+        ]
+      },
+      "unjustified_abstentions": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "unsupported_numbers": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "unsupported_queries": {
+        "count": 0,
+        "of": 4,
+        "ids": []
+      },
+      "checker_false_accepts": {
+        "count": 0,
+        "of": 0,
+        "ids": []
+      },
+      "checker_false_rejects": {
+        "count": 0,
+        "of": 8,
+        "ids": []
+      },
+      "first_only": {
+        "count": 0,
+        "of": 8,
+        "ids": []
+      },
+      "answerable_statuses": {
+        "ran": 8
+      },
+      "missing_statuses": {
+        "abstain": 4
+      }
+    }
+  }
+}
