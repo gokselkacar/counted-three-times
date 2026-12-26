@@ -1,8 +1,7 @@
 """Build index.html from the recorded files. Offline, no model, no network, no packages.
 
 python3 -B page/build.py                      writes page/index.html
-python3 -B page/build.py --site FOLDER        also writes FOLDER/index.html for the portfolio
-                                              site, where "All projects" links to ../
+python3 -B page/build.py --site FOLDER        also writes FOLDER/index.html for the portfolio site
 
 Reads evaluation/ and examples/proof.py. Every amount on the page comes from there.
 The saved SQL runs again here in an in-memory SQLite database, only to list every
@@ -20,7 +19,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 REPLAY = ROOT / "evaluation"
-PORTFOLIO = "https://gokselkacar.github.io/how-i-work/"
+PORTFOLIO = "https://gokselkacar.github.io/"
 FOCUS_MODEL, FOCUS_Q = "Qwen4 35B A3B", "12"
 # Named after the orders that match the question on the first screen.
 SETS = {"A": "One line, 3 pens", "B": "Several orders", "C": "One order, three lines"}
@@ -243,4 +242,4 @@ if __name__ == "__main__":
     data = collect()
     write(HERE, page(data, PORTFOLIO))
     if site:
-        write(site, page(data, "../"))
+        write(site, page(data, PORTFOLIO))
