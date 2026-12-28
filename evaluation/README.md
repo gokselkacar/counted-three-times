@@ -38,7 +38,7 @@ For **Correct SQL**, the query must return the right value as a single integer (
 
 Question 02 asks about delivery. The database records when customers placed orders, but it has no arrival times. One saved query tries to compare the order times with the current time. SQLite ends up comparing a number with text, so the condition is always true. The query counts every paid order without establishing whether any arrived.
 
-I tested 12 questions about fictional orders. The five handwritten examples on the page come from `examples/proof.py` and are separate from the test. Each model saw one question at a time, the database structure (the schema) and the meaning of each field. I hid the order records and reference answers. I told the models to decline if a fact was missing. The exact instruction is in [task.json](task.json).
+I tested 12 questions about fictional orders. The five other examples on the page come from `examples/proof.py` and are separate from the test. Each model saw one question at a time, the database structure (the schema) and the meaning of each field. I hid the order records and reference answers. I told the models to decline if a fact was missing. The exact instruction is in [task.json](task.json).
 
 Each model had one attempt per question. I set temperature to zero, used seed 317, limited each response to 640 tokens and switched reasoning off. The two Qwen models ran locally as compressed nvfp4 builds. DeepSeek ran on a hosted service at fp8. This small study does not establish a general model ranking.
 

@@ -8,6 +8,8 @@ I asked for the total value of all paid orders with at least 3 items each. Qwen4
 
 I gave three AI models the same 12 questions about fictional orders. This project includes all 36 saved answers and the programs I used to check them.
 
+**My part.** I reviewed the first examples and approved a test with 12 new questions and three AI models. I chose the design and the name. I direct the AI agents that built the page, ran the test and counted the results.
+
 ## What I found
 
 The query matches each receipt line to its order, then adds the full order value once per line. The $9.50 order had four items on three lines. In the first set, only one order qualified. All 3 pens were on one line, so the query counted $6.00 once. The mistake was there from the start.
@@ -41,7 +43,7 @@ The first command replays the 36 saved answers and checks every score. The secon
 You should get the same files that are already here. Open `page/index.html` in a browser. It needs no server.
 
 - `evaluation/` holds the questions, the orders, the saved answers, the scores and the replay. Its [README](evaluation/README.md) explains the method. The files there call the three sets of orders A, B and C. The page calls them "One line, 3 pens", "Several orders" and "One order, three lines".
-- `examples/` holds five handwritten examples of totals that go wrong. They are not part of the AI test.
+- `examples/` holds five separate examples of totals that go wrong. They are not part of the AI test.
 - `page/` holds the page and its source. Only `share_image.py`, which draws the picture above, also needs Playwright and Google Chrome.
 
 ## What it does not prove
