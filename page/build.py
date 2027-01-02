@@ -217,7 +217,7 @@ def page(data, home):
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     html = re.sub(r"\{\{t\.(\w+)\}\}", lambda m: str(data["totals"][m[1]]), html)
     html = re.sub(r"\{\{s\.(\w)\}\}", lambda m: SETS[m[1]], html)
-    for key, value in {"SCORES": scores(data["models"]), "HOME": home, "CSP": csp, "CSS": css, "NOSCRIPT": NOSCRIPT, "JS": js, "DATA": blob}.items():
+    for key, value in {"SCORES": scores(data["models"]), "HOME": home, "FILM": "data:image/webp;base64," + base64.b64encode((src / "film.webp").read_bytes()).decode(), "CSP": csp, "CSS": css, "NOSCRIPT": NOSCRIPT, "JS": js, "DATA": blob}.items():
         html = html.replace("{{" + key + "}}", value)
     need("{{" not in html, "a placeholder was left")
     return html
